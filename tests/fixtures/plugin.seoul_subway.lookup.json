@@ -1,0 +1,40 @@
+{
+  "errorMessage": {
+    "status": 200,
+    "code": "INFO-000",
+    "message": "정상 처리되었습니다.",
+    "link": "",
+    "developerMessage": "",
+    "total": 4
+  },
+  "realtimeArrivalList": [
+    {
+      "subwayId": "1002",
+      "trainLineNm": "성수행 - 잠실방면",
+      "barvlDt": "60",
+      "arvlMsg2": "강남 도착",
+      "updnLine": "내선"
+    },
+    {
+      "subwayId": "1002",
+      "trainLineNm": "신도림행 - 사당방면",
+      "barvlDt": "180",
+      "arvlMsg2": "교대 도착",
+      "updnLine": "외선"
+    },
+    {
+      "subwayId": "1002",
+      "trainLineNm": "성수행 - 잠실방면",
+      "barvlDt": "300",
+      "arvlMsg2": "역삼 진입",
+      "updnLine": "내선"
+    },
+    {
+      "subwayId": "1009",
+      "trainLineNm": "중앙보훈병원행 - 신논현방면",
+      "barvlDt": "120",
+      "arvlMsg2": "신논현 진입",
+      "updnLine": "상행"
+    }
+  ]
+}
