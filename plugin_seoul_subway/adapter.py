@@ -57,8 +57,17 @@ def _build_tool() -> Any:
     )
 
 
-TOOL = _build_tool()
+_TOOL_CACHE: Any = None
 
+
+def __getattr__(name: str) -> Any:
+    """PEP 562 lazy TOOL."""
+    global _TOOL_CACHE
+    if name == "TOOL":
+        if _TOOL_CACHE is None:
+            _TOOL_CACHE = _build_tool()
+        return _TOOL_CACHE
+    raise AttributeError(name)
 
 def _row_to_arrival(row: dict[str, Any]) -> dict[str, Any]:
     return {
